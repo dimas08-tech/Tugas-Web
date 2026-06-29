@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV Portofolio Pribadi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav id="navbar">
+        <div class="logo">Portofolio<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#experience">Pengalaman</a></li>
+            <li><a href="#education">Pendidikan</a></li>
+            <li><a href="#skills">Keahlian</a></li>
+        </ul>
+        <button id="theme-toggle"><i class="fas fa-moon"></i></button>
+    </nav>
+
+    <header id="home" class="section">
+        <div class="hero-content fade-in">
+            <h3>Halo, perkenalkan saya</h3>
+            <h1>Dimas Andhika Putra</h1>
+            <h2>Saya seorang <span id="typing-text"></span><span class="cursor">|</span></h2>
+            <p>Lulusan baru yang berdedikasi tinggi, siap membangun karier di industri teknologi dan memberikan solusi digital yang inovatif.</p>
+            <div class="hero-buttons">
+                <a href="#" class="btn primary-btn"><i class="fas fa-download"></i> Download CV</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-image fade-in">
+            <img src="profile.jpeg" alt="Foto Profil">
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <h2 class="section-title">Tentang <span>Saya</span></h2>
+        <div class="about-container fade-in">
+            <div class="contact-info">
+                <h3>Data Diri & Kontak</h3>
+                <ul>
+                    <li><i class="fas fa-user"></i> <strong>Nama:</strong> Dimas Andhika Putra</li>
+                    <li><i class="fas fa-phone"></i> <strong>Telepon:</strong> +6288225381838</li>
+                    <li><i class="fas fa-envelope"></i> <strong>Email:</strong> dimasandhikap100@email.com</li>
+                    <li><i class="fas fa-map-marker-alt"></i> <strong>Domisili:</strong> Semarang, Indonesia</li>
+                    <li><i class="fab fa-linkedin"></i> <strong>LinkedIn:</strong> linkedin.com/in/dimas-andhika</li>
+                    <li><i class="fab fa-github"></i> <strong>GitHub:</strong> github.com/dimas08-tech</li>
+                </ul>
+            </div>
+            <div class="summary">
+                <h3>Ringkasan Profesional</h3>
+                <p>Saya adalah lulusan Teknik Informatika yang memiliki pemahaman analitis kuat mengenai perancangan sirkuit logika digital, manajemen basis data relasional (SQL), serta arsitektur jaringan komputer. Memiliki minat besar terhadap pengembangan sistem dan optimalisasi struktur data. Tujuan profesional saya adalah berkontribusi dalam tim yang dinamis untuk membangun infrastruktur teknologi yang andal dan aman, sembari terus belajar dan beradaptasi dengan perkembangan IT terkini.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="section">
+        <h2 class="section-title">Pengalaman <span>Kerja & Proyek</span></h2>
+        <div class="timeline fade-in">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>Network & Troubleshooting Laptop/PC</h3>
+                    <h4>PT IT Service Centre</h4>
+                    <span class="period"><i class="fas fa-calendar-alt"></i> Oct 2024 - Apr 2025</span>
+                    <p>Melakukan troubleshooting hardware dan software pada laptop, menginstal ulang sistem operasi, mengonfigurasi driver dan aplikasi, serta melakukan upgrade maupun penggantian komponen seperti RAM, SSD/HDD, keyboard, dan baterai.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <h3>UI/UX Design</h3>
+                    <h4>Freelance</h4>
+                    <span class="period"><i class="fas fa-calendar-alt"></i> Aug 2025 - Mei 2025</span>
+                    <p>Mendesain antarmuka aplikasi menggunakan Figma dengan mengutamakan kemudahan penggunaan, konsistensi desain, dan pengalaman pengguna yang lebih baik.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section bg-alt">
+        <h2 class="section-title">Riwayat <span>Pendidikan</span></h2>
+        <div class="education-cards fade-in">
+            <div class="card">
+                <i class="fas fa-graduation-cap card-icon"></i>
+                <h3>SMK N 5 SEMARANG</h3>
+                <h4>Teknik Komputer Jaringan</h4>
+                <p class="year">2022 - 2025</p>
+                <p><strong>IPK:</strong> 91.5 / 100</p>
+                <p>Fokus pada Jaringan Komputer, Struktur Data, dan Topologi Jaringan.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <h2 class="section-title">Keahlian <span>(Skills)</span></h2>
+        <div class="skills-container fade-in">
+            <div class="skill-category">
+                <h3><i class="fas fa-laptop-code"></i> Hard Skills</h3>
+                <div class="skill">
+                    <span class="skill-name">Computer Networking</span>
+                    <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">SQL Database</span>
+                    <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">HTML, CSS, JavaScript</span>
+                    <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill">
+                    <span class="skill-name">Data Structures & Algorithms</span>
+                    <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-users"></i> Soft Skills</h3>
+                <ul class="soft-skills-list">
+                    <li><i class="fas fa-check-circle"></i> Problem Solving yang Analitis</li>
+                    <li><i class="fas fa-check-circle"></i> Komunikasi Efektif</li>
+                    <li><i class="fas fa-check-circle"></i> Kemampuan Bekerja dalam Tim</li>
+                    <li><i class="fas fa-check-circle"></i> Adaptasi Teknologi Baru</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section bg-alt">
+        <h2 class="section-title">Sertifikasi & <span>Pelatihan</span></h2>
+        <div class="cert-list fade-in">
+            <div class="cert-item">
+                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                <div class="cert-details">
+                    <h3>Cisco Certified Network Associate (CCNA) Preparation</h3>
+                    <p>Cisco Networking Academy | 2026</p>
+                </div>
+            </div>
+            <div class="cert-item">
+                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                <div class="cert-details">
+                    <h3>Belajar Dasar AI</h3>
+                    <p>Dicoding Indonesia | 2025</p>
+                </div>
+            </div>
+            <div class="cert-item">
+                <div class="cert-icon"><i class="fas fa-certificate"></i></div>
+                <div class="cert-details">
+                    <h3>Menguasai AI Untuk Generasi Baaru</h3>
+                    <p>Decomus | 2025</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="footer-content">
+            <h3>Mari Terhubung!</h3>
+            <p>Tertarik untuk berkolaborasi atau memiliki pertanyaan? Jangan ragu untuk menghubungi saya melalui platform di bawah ini.</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-telegram-plane"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Dimas Andhika Putra. Semua Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" title="Kembali ke atas"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
